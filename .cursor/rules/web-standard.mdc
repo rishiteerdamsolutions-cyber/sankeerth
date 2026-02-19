@@ -1,0 +1,37 @@
+---
+description: Front-end architecture rules for React 19, Tailwind v4, and Visible Grid aesthetic
+globs: **/*.{tsx,ts,css}
+alwaysApply: true
+---
+
+# Web Standard: React 19 & Tailwind v4
+
+## React 19 Patterns
+
+- Use new hooks like `useActionState` instead of deprecated `useFormState`
+- Pass `ref` as a regular prop—no `forwardRef` wrapper
+- Prefer Server Components where possible; use `"use client"` only when needed
+
+## Tailwind v4 Styling
+
+- Use the `@theme` directive in CSS for design tokens
+- Use OKLCH color formats for vibrant, consistent dark themes
+- Prefer `size-*` utilities instead of `w-*` and `h-*` when appropriate
+
+## Visible Grid Aesthetic
+
+- Every major section must be contained within borders (`1px solid`, low opacity)
+- Mimic technical infrastructure through visible structural lines
+- Use `border-white/10` or similar for subtle grid delineation
+
+## Performance
+
+- Optimize all SVGs (remove unnecessary metadata, use viewBox)
+- Ensure 0 layout shifts (explicit dimensions, aspect-ratio)
+- Maximize Framer Motion hardware acceleration (`transform`, `opacity`)
+
+## Typography
+
+- **Satoshi** for Headlines (H1–H3)
+- **Inter** for Body text
+- **Space Mono** for Technical Labels

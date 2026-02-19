@@ -1,0 +1,144 @@
+FABRICATED FACTS — Items that need to be replaced with real information
+=======================================================================
+
+All items below were invented as placeholder content. They MUST be
+replaced with Sankeerth's actual details before the site goes live.
+
+
+1. RECOGNITION & AWARDS (src/components/Recognition.tsx)
+---------------------------------------------------------
+FAKE AWARDS:
+- "Cybersecurity Excellence Award" — Industry Recognition, 2023
+- "Outstanding Contribution to Identity Security" — Enterprise Security Forum, 2022
+- "Top 40 Under 40 in Cybersecurity" — Security Industry Association, 2021
+
+ASSUMED CERTIFICATIONS (may or may not be real):
+- CISSP (ISC²)
+- CISM (ISACA)
+- AWS Certified Security — Specialty
+
+ASSUMED MEMBERSHIPS:
+- ISC²
+- ISACA
+- Cloud Security Alliance (CSA)
+- OWASP Foundation
+- IEEE Computer Society
+
+
+2. THOUGHT LEADERSHIP (src/components/ThoughtLeadership.tsx)
+-------------------------------------------------------------
+FAKE SPEAKING ENGAGEMENTS:
+- RSA Conference, San Francisco — "AI-Driven Threat Detection: From Theory to Production" (2024)
+- Black Hat USA, Las Vegas — "Zero Trust at Scale: Lessons from Enterprise Identity Architecture" (2023)
+- Gartner Security & Risk Summit, National Harbor — "Building the Next-Generation SOC with Machine Learning" (2023)
+- ISACA North America Conference, Washington D.C. — "Governance in the Age of AI Security" (2022)
+
+FAKE PUBLICATIONS:
+- "Applying Machine Learning to Real-Time Threat Intelligence Correlation" — IEEE Security & Privacy (2024)
+- "Zero Trust Identity Architecture: A Framework for Enterprise Adoption" — ISACA Journal (2023)
+- "The Future of SOC Automation: An AI-First Approach" — Dark Reading (2023)
+- "Securing Cloud-Native Applications with Identity-Centric Design" — CSO Online (2022)
+
+FAKE ADVISORY ROLES:
+- Technical Reviewer — NIST Cybersecurity Framework Updates
+- Advisory Board — University Cybersecurity Research Program
+- Judge — Annual Cybersecurity Innovation Awards
+- Mentor — SANS Institute Cybersecurity Leadership Program
+- Peer Reviewer — IEEE Transactions on Information Forensics
+
+
+3. IMPACT NUMBERS (src/components/ImpactNumbers.tsx)
+-----------------------------------------------------
+ALL METRICS ARE INVENTED:
+- 50M+ Users Protected
+- 2B+ Security Events / Day
+- 50+ Engineers Led
+- 99.97% Uptime Achieved
+- 40% Incident Reduction
+- 16+ Years of Experience (this came from original prompt, may be accurate)
+
+
+4. CAREER TIMELINE (src/components/CareerTimeline.tsx)
+-------------------------------------------------------
+ALL ROLES, COMPANIES, LOCATIONS, AND ACHIEVEMENTS ARE INVENTED:
+
+- 2022–Present: "Vice President, Cybersecurity & AI" at "Fortune 100 Enterprise — United States"
+  - "$25M+ annual security budget" — invented
+  - "team of 50+ engineers" — invented
+  - "zero-trust transformation across 30 countries" — invented
+  - "reducing incident response time by 85%" — invented
+
+- 2019–2022: "Senior Director, Identity & Cloud Security" at "Global Financial Services Firm — New York, NY"
+  - "50M+ customers across 30 markets" — invented
+  - SOC 2 / ISO 27001 certification work — invented
+
+- 2016–2019: "Director, Security Operations" at "Fortune 500 Technology Company — San Francisco, CA"
+  - "2B+ events/day" — invented
+  - "MTTD by 60%" — invented
+  - "30+ person team" — invented
+
+- 2012–2016: "Principal Security Architect" at "Enterprise Technology — United States"
+  - All highlights invented
+
+- 2009–2012: "Senior Security Engineer" at "Global Consulting Firm — United States"
+  - All highlights invented
+
+
+5. ABOUT SECTION (src/components/About.tsx)
+--------------------------------------------
+ASSUMED/INVENTED:
+- "M.S. Computer Science" — assumed education
+- "50+ engineers and analysts" — invented team size
+- "billions of events daily" — invented scale
+- CISSP, CISM, AWS Security Specialty — assumed certifications
+- NIST, SOC 2, ISO 27001 framework experience — assumed
+- "active contributor to the U.S. cybersecurity community" — assumed
+
+
+6. FEATURED PROJECTS (src/components/FeaturedProjects.tsx)
+-----------------------------------------------------------
+ALL FOUR PROJECTS ARE ENTIRELY FICTIONAL:
+
+- "Enterprise Zero-Trust IAM Platform" at "Fortune 100 Financial Institution"
+  - 50M+ users, 30 countries, 78% incident reduction — all invented
+
+- "AI-Powered Threat Detection Engine" at "Global Technology Enterprise"
+  - 2B+ events/day, 40% fewer false positives, 60% faster MTTD — all invented
+
+- "Next-Generation Security Operations Center" at "Fortune 500 Enterprise"
+  - 50+ team, 70% automation, MTTR 4hrs to 22min — all invented
+
+- "Multi-Cloud Security Architecture" at "Leading U.S. Healthcare Organization"
+  - HIPAA, SOC 2 Type II, HITRUST — all invented
+
+
+7. HERO SECTION (src/components/Hero.tsx)
+------------------------------------------
+ASSUMED:
+- Credential badges: CISSP, CISM, AWS Security, AI/ML — assumed
+
+
+8. EXPERTISE / WHAT I BUILD (src/components/WhatIBuild.tsx)
+------------------------------------------------------------
+ALL METRICS ARE INVENTED:
+- "2B+ events/day, 60% faster detection"
+- "50M+ users, Zero Trust, NIST 800-63"
+- "40% fewer false positives, 70% automation"
+- "Multi-cloud, 99.97% uptime, IaC security"
+
+
+9. CONTACT LINKS (src/components/Contact.tsx & Footer.tsx)
+-----------------------------------------------------------
+ALL URLS ARE PLACEHOLDER:
+- LinkedIn: https://linkedin.com/in/sankeerth
+- Email: hello@sankeerth.com
+- GitHub: https://github.com/sankeerth
+
+
+=======================================================================
+WHAT IS NOT FABRICATED (came from the original prompt):
+- Name: Sankeerth Raj Sundrugu
+- General domain: Cybersecurity & AI
+- "16+ years" experience claim
+- Title: "Cybersecurity & AI Executive"
+=======================================================================
