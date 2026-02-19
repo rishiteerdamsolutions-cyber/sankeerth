@@ -1,54 +1,30 @@
 import type { Metadata } from "next";
-import { Inter, Space_Mono } from "next/font/google";
 import "./globals.css";
-
-const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin"],
-});
-
-const spaceMono = Space_Mono({
-  variable: "--font-space-mono",
-  subsets: ["latin"],
-  weight: ["400", "700"],
-});
 
 export const metadata: Metadata = {
   title: "Sankeerth Raj Sundrugu — Cybersecurity & AI Executive",
   description:
-    "Executive leader in cybersecurity, identity, and AI. 16+ years architecting security infrastructure for Fortune 500 enterprises and global technology organizations.",
-  openGraph: {
-    title: "Sankeerth Raj Sundrugu — Cybersecurity & AI Executive",
-    description:
-      "Executive leader in cybersecurity, identity, and AI. 16+ years architecting security infrastructure at scale.",
-    type: "website",
-    locale: "en_US",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Sankeerth Raj Sundrugu — Cybersecurity & AI Executive",
-  },
+    "Executive technology leader with 16+ years in cybersecurity, identity & access management, and AI-driven security operations.",
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
-    <html lang="en" className="dark" suppressHydrationWarning>
+    <html lang="en">
       <head>
         <link
-          href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap"
+          href="https://api.fontshare.com/v2/css?f[]=satoshi@700,900&display=swap"
+          rel="stylesheet"
+        />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap"
           rel="stylesheet"
         />
       </head>
-      <body
-        className={`${inter.variable} ${spaceMono.variable} antialiased`}
-        suppressHydrationWarning
-      >
-        {children}
-      </body>
+      <body className="antialiased">{children}</body>
     </html>
   );
 }
